@@ -1,0 +1,5 @@
+name = "doubao-nobel-sna-spherical-nucleic-acids-chemistry-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
